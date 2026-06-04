@@ -1,0 +1,15 @@
+[project]
+name = "static_stream_parsing"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "ivanabramov-dev", email = "ivan.abramov@1win.vision"},
+]
+dependencies = ["curl-cffi>=0.15.0", "KickApi>=0.3.7"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
